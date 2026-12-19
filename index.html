@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MosaicScope · Links</title>
+<meta name="description" content="Links for MosaicScope by Chris Jacob: photography and music videos, DJ CJ, and @mosaicscope on Instagram.">
+<meta name="theme-color" content="#0e0b0a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MosaicScope · Links">
+<meta property="og:description" content="Photography, music videos and DJ CJ by Chris Jacob. Follow @mosaicscope on Instagram.">
+<meta property="og:image" content="https://mosaicscope.pages.dev/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://mosaicscope.pages.dev/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Serif:ital@1&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ink:#0e0b0a; --ink-2:#1a1412; --paper:#eee4d3; --dim:#9a8d80;
+  --red:#ec2a1c; --acid:#c6ff3d; --sodium:#f6b62c; --line:rgba(238,228,211,.16);
+  --f-display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --f-serif:"Instrument Serif",Georgia,serif;
+  --f-body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --ease:cubic-bezier(.2,.8,.1,1);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ink);color:var(--paper)}
+body{
+  min-height:100svh;display:flex;flex-direction:column;align-items:center;
+  padding:calc(env(safe-area-inset-top,0px) + 48px) 20px calc(env(safe-area-inset-bottom,0px) + 32px);
+  font:400 1rem/1.55 var(--f-body);-webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(60vmax 40vmax at 15% -10%, rgba(236,42,28,.22), transparent 60%),
+    radial-gradient(50vmax 40vmax at 110% 110%, rgba(198,255,61,.10), transparent 60%),
+    var(--ink);
+}
+body::after{ /* film grain */
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+.mono{font-family:var(--f-mono);font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase}
+
+main{width:100%;max-width:460px;display:flex;flex-direction:column;gap:14px}
+
+header{text-align:center;margin-bottom:18px}
+.avatar{
+  width:96px;height:96px;margin:0 auto 18px;border-radius:50%;
+  display:grid;place-items:center;
+  background:conic-gradient(from 200deg,var(--red),var(--sodium),var(--acid),var(--red));
+  padding:3px;
+}
+.avatar span{
+  width:100%;height:100%;border-radius:50%;background:var(--ink);
+  display:grid;place-items:center;font:900 2.1rem/1 var(--f-display);letter-spacing:.02em;
+}
+h1{margin:0;font:900 clamp(2.6rem,11vw,3.6rem)/.9 var(--f-display);text-transform:uppercase;letter-spacing:.01em}
+.tag{margin:10px 0 0;font:italic 1.25rem/1.3 var(--f-serif);color:var(--dim)}
+.loc{margin-top:8px;color:var(--dim)}
+
+.link{
+  position:relative;display:flex;align-items:center;gap:14px;
+  padding:16px 18px;text-decoration:none;
+  background:var(--ink-2);border:1px solid var(--line);
+  transition:transform .35s var(--ease),border-color .25s,background .25s;
+}
+.link:hover{transform:translateY(-2px);border-color:rgba(238,228,211,.4);background:#211915}
+.link:active{transform:translateY(0)}
+.link .ico{flex:0 0 44px;height:44px;display:grid;place-items:center;border:1px solid var(--line)}
+.link .ico svg{width:22px;height:22px}
+.link .txt{flex:1;min-width:0}
+.link strong{display:block;font:700 1.45rem/1 var(--f-display);text-transform:uppercase;letter-spacing:.02em}
+.link small{display:block;margin-top:4px;color:var(--dim);font-size:.875rem}
+.link .arr{flex:0 0 auto;font-family:var(--f-mono);color:var(--dim);transition:transform .35s var(--ease),color .25s}
+.link:hover .arr{transform:translateX(4px);color:var(--paper)}
+
+/* Instagram plug: the loud one */
+.ig{
+  margin-top:6px;padding:22px 20px;text-decoration:none;display:block;text-align:center;
+  background:var(--red);color:var(--ink);border:0;
+  transition:transform .35s var(--ease),background .25s;
+}
+.ig:hover{transform:translateY(-2px) rotate(-.4deg);background:#ff3b2c}
+.ig .mono{display:block;opacity:.75}
+.ig strong{display:block;margin:6px 0 4px;font:900 clamp(2.2rem,10vw,3rem)/.9 var(--f-display);text-transform:uppercase}
+.ig .cta{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:9px 16px;background:var(--ink);color:var(--paper);font:600 .9rem/1 var(--f-body)}
+.ig .cta svg{width:16px;height:16px}
+
+footer{margin-top:auto;padding-top:40px;text-align:center;color:var(--dim)}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="avatar" aria-hidden="true"><span>MS</span></div>
+    <h1>MosaicScope</h1>
+    <p class="tag">Photography, music videos &amp; DJ CJ</p>
+    <p class="mono loc">Chris Jacob · Christchurch, NZ</p>
+  </header>
+
+  <a class="link" href="https://mosaicscope.pages.dev/">
+    <span class="ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="14" rx="1"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+    </span>
+    <span class="txt"><strong>MosaicScope</strong><small>Photos, music videos, rates &amp; bookings</small></span>
+    <span class="arr" aria-hidden="true">→</span>
+  </a>
+
+  <a class="link" href="https://mosaicscope.github.io/dj-cj/">
+    <span class="ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M21 12h-3"/></svg>
+    </span>
+    <span class="txt"><strong>DJ CJ</strong><small>DJ software for your controller</small></span>
+    <span class="arr" aria-hidden="true">→</span>
+  </a>
+
+  <a class="ig" href="https://www.instagram.com/mosaicscope/" rel="me">
+    <span class="mono">Follow on Instagram</span>
+    <strong>@mosaicscope</strong>
+    <span class="cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      Open Instagram
+    </span>
+  </a>
+</main>
+<footer class="mono">© <span id="y">2026</span> MosaicScope</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
